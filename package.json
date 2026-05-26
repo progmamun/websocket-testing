@@ -12,11 +12,14 @@
   "license": "ISC",
   "packageManager": "pnpm@10.33.3",
   "dependencies": {
-    "systeminformation": "^5.31.6",
-    "ws": "^8.21.0"
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3",
+    "systeminformation": "^5.31.6"
   },
   "devDependencies": {
-    "@types/ws": "^8.18.1",
-    "tsx": "^4.22.3"
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
   }
 }
